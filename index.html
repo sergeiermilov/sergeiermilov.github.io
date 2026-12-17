@@ -3,17 +3,185 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Sergei Ermilov</title>
-	<style>
-		body {
-			font-family: 'system-ui', sans-serif;
-		}
-		a {
-			color: #1155CC;
-		}
-	</style>
+
+    <link rel="icon" type="image/png" href="./icons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+    <link rel="shortcut icon" href="./icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Sergei Ermilov" />
+    <link rel="manifest" href="./icons/site.webmanifest" />
+
+	<title>Sergei Ermilov &mdash; Indie Developer</title>
+	<link rel="stylesheet" href="./lite.css">
 </head>
-<body>
-	<p>We'll be back soon.</p>
+<body class="page-grid" id="top">
+
+    <header class="site-header">
+        <div class="container header-grid">
+            <div class="header-logo">
+                <a href="/"><img src="./img/logo.svg" alt="Sergei Ermilov" title="Sergei Ermilov" width="38" height="38" class="d-inline-block align-top"></a>
+            </div>
+            <nav class="header-nav" aria-label="Main navigation">
+                <a href="./projects/">Projects</a>                
+                <a href="./about/">About</a>
+                <a href="./contacts/">Contacts</a>
+            </nav>
+            <div class="header-cta">
+                <a href="./contacts/" class="btn-order">Let's Build</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Основной контент -->
+    <main class="site-main">
+        
+        <!-- Первый экран (Hero: 2 колонки) -->
+        <section class="section hero-section" id="about">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="text-xl">Indie Developer and&nbsp;<span class="gradient-title">Technical SEO Consultant</span></h1>
+                    <p>Building independent web products and performance-driven business tools from scratch, powered by advanced UX/UI and modern architecture. Scaling and flipping for growth.</p>
+                </div>
+                <div class="hero-media">
+                    <img src="./img/sergei-300.png" alt="Sergei Ermilov" style="max-width: 180px;height: auto;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Цитата / Акцентный блок на всю ширину -->
+        <section class="section">
+            <div class="container">
+                <figure class="quote-block">
+                    <blockquote>
+                        <p>«In the AI era, all that matters is the result...»</p>
+                    </blockquote>
+                    <figcaption>
+                        — Sergei Ermilov, <cite>consultant</cite>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Секция продуктов (Сетка карточек) -->
+        <section class="section" id="products">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Projects</h2>
+                </div>
+                <div class="cards-grid cards-grid--3">
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/soloway/"><img src="./img/001-soloway.jpg" alt="Soloway" class="rounded-12"></a></div>
+							<div class="font-bold">Soloway</div>
+						</div>						
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/discover/"><img src="./img/005-discover-01.jpg" alt="Discover This World" class="rounded-12"></a></div>
+							<div class="font-bold">Discover This World</div>
+						</div>						
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/usabilla/"><img src="./img/004-usabilla.jpg" alt="Usabilla" class="rounded-12"></a></div>
+							<div class="font-bold">Usabilla</div>
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/flower-Shop/"><img src="./img/003-flower.jpg" alt="Flower Shop" class="rounded-12"></a></div>
+							<div class="font-bold">Flower Shop</div>
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/skmbrd/"><img src="./img/002-skmbrd.jpg" alt="SKMBRD" class="rounded-12"></a></div>
+							<div class="font-bold">SKMBRD</div>
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div><a href="./projects/surf-school/"><img src="./img/001-surf-700.jpg" alt="Surf School" class="rounded-12"></a></div>
+							<div class="font-bold">Surf School</div>
+						</div>
+					</article>
+                </div>
+            </div>
+        </section>
+
+		<section class="section" id="raiting">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Five star freelancer</h2>
+                </div>
+                <div class="cards-grid cards-grid--2" style="margin-bottom: 1em;">
+                    <article class="card">
+						<div class="d-flex flex-column raiting-grid">
+							
+							<p><img src="./img/stars.svg" alt="Kwork" width="120" height="22"></p>
+							<p><img src="./img/kwork-word-125-24.svg" alt="Kwork" width="155" height="30">
+							</p>
+							<p class="font-bold">@sergeiermilov</p>
+							<p class="text-center">Rating on Kwork: <b>5.0</b></p>
+							<p class="text-center">Orders completed: <b>35</b></p>
+							<p class="text-center">Total reviews: <b>22</b></p>
+							<a href="https://kwork.com/user/sergeiermilov" class="btn-order" target="_blank">See Profile</a>
+						
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column raiting-grid">
+							
+							<p><img src="./img/fiverr-stars.svg" alt="Kwork" width="130" height="24"></p>
+							<p><img src="./img/fiverr-word-80-24.svg" alt="Kwork" width="120" height="36">
+							</p>
+							<p class="font-bold">@uzabila</p>
+							<p class="text-center">Rating on Fiverr: <b>5.0</b></p>
+							<p class="text-center">Orders completed: <b>40</b></p>
+							<p class="text-center">Total reviews: <b>27</b></p>
+							<a href="https://www.fiverr.com/uzabila" class="btn-order" target="_blank">See Profile</a>
+						
+						</div>
+					</article>
+                </div>
+                <div class="cards-grid cards-grid--3">
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div class="text-xl font-bold">16+</div>
+							<div>years of experience</div>
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div class="text-xl font-bold">70+</div>
+							<div>completed projects</div>
+						</div>
+					</article>
+                    <article class="card">
+						<div class="d-flex flex-column">
+							<div class="text-xl font-bold">24/7</div>
+							<div>Support for customers online</div>
+						</div>
+					</article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="container" style="margin-bottom: 2em;">
+        <a href="#top" class="back-top" style="scroll-behavior: smooth">↑ Top</a>
+    </div>
+
+    <footer class="site-footer" id="contacts">
+        <div class="container footer-grid">
+            <div class="footer-copy">© 2026 Sergei Ermilov</div>
+            <div class="footer-links d-flex flex-row flex-wrap align-items-center">
+				<a href="https://github.com/sergeiermilov" target="_blank" title="GitHub"><img src="../img/gh.svg" alt="GitHub" width="24" height="24"></a>
+				<a href="https://www.behance.net/uxuimedia" target="_blank" title="Behance"><img src="../img/bh.svg" alt="Behance" width="24" height="24"></a>
+				<a href="https://dribbble.com/uxuimedia" target="_blank" title="Dribbble"><img src="../img/dribbble.svg" alt="Dribbble" width="24" height="24"></a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

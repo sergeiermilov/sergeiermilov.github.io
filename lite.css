@@ -1,0 +1,366 @@
+/* ==========================================================================
+   1. Базовый сброс и переменные
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+:root {
+    --container-max: 1140px;
+    --gap-sm: 16px;
+    --gap-md: 24px;
+    --gap-lg: 48px;
+    --border-color: #e5e7eb;
+    --bg-main: #ffffff;
+    --bg-muted: #f8f9fa;
+    --text-main: #111827;
+    --text-muted: #6b7280;
+	--main-blue: #305cde;
+	--lite-blue: #1155cc;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, system-ui, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-main);
+    background-color: var(--bg-main);
+}
+
+a {
+	color: var(--main-blue);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.img-avatar {
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: auto;
+}
+
+blockquote {
+    background-color: #f7f8fa;
+    padding: 1em;
+    font-style: italic;
+    font-size: 1.5em;
+    margin-left: 0;
+    border-radius: 12px;
+    color: #565656;
+    text-align: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+a.link-to-blog {
+    border: 2px solid black;
+    padding: .5rem 1rem;
+    text-decoration: none;
+    border-radius: 99px;
+    color: black;
+}
+
+a.link-to-blog:hover {
+    border: 2px solid #656565;
+    text-decoration: none;
+}
+
+a.back-top {
+    text-decoration: none;
+    color: #656565;
+}
+
+a.back-top:hover {
+    color: #000000;
+    text-decoration: none;
+}
+
+/**
+ * GENERAL
+ **/
+
+.btn-order {
+    background: linear-gradient(135deg, #00b4e6 0%, #0056b3 100%);
+    color: #ffffff;
+    border: none;
+    font-size: 1em;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3) !important;
+	padding: 0.5em 1em;
+	border-radius: 1em;
+	text-decoration: none;
+	font-weight: 600;
+	display: inline-flex;
+	transition: transform 0.2s ease;
+}
+
+.btn-order:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.4) !important;
+    filter: brightness(1.1);
+}
+
+.hero-content h1 {
+	line-height: 1.15;
+}
+
+.font-bold {
+	font-weight: 700;
+}
+
+.rounded-12{
+	border-radius: 12px;
+}
+
+.gradient-title {
+    color: #b86bff;
+    background-image: linear-gradient(90deg, #e3125e 0%, #ff7e59 100%);
+    background-size: 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+/**
+ * FLEX
+ **/
+
+.d-flex {
+	display: flex;
+	gap: 16px
+}
+
+.flex-wrap {
+	flex-wrap: wrap;
+}
+
+.flex-row {
+	flex-direction: row;
+}
+
+.flex-column {
+	flex-direction: column;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+/* ==========================================================================
+   2. Главный каркас страницы (Sticky Footer на CSS Grid)
+   ========================================================================== */
+.page-grid {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.raiting-grid p {
+	margin-bottom: 0.5em;
+	margin-top: 0;
+	line-height: 1;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.container-fluid {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+.section {
+    padding-block: var(--gap-lg);
+}
+
+.section-head {
+    margin-bottom: var(--gap-md);
+}
+
+.section-head h2 {
+    margin: 0;
+}
+
+/* ==========================================================================
+   3. Сетка шапки (.header-grid)
+   ========================================================================== */
+.site-header {    
+    padding-block: 16px;
+}
+
+/* На мобильных: логотип слева, кнопка справа, меню второй строкой на всю ширину */
+.header-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+.header-nav {
+    grid-column: 1 / -1; /* Занимает всю ширину второй строки */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+}
+
+.header-nav a {
+	font-weight: 600;
+	color: #000000;
+	text-decoration: none;
+}
+
+.header-nav a:hover {
+	color: #656565;
+	text-decoration: none;
+}
+
+/* На десктопе (от 768px): всё выстраивается в одну линию в 3 колонки */
+@media (min-width: 768px) {
+    .header-grid {
+        grid-template-columns: auto 1fr auto;
+        gap: var(--gap-md);
+    }
+
+    .header-nav {
+        grid-column: auto;
+        padding-top: 0;
+        border-top: none;
+    }
+}
+
+
+/* ==========================================================================
+   4. Сетка первого экрана (.hero-grid) и цитаты (.quote-grid)
+   ========================================================================== */
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap-md);
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .hero-grid {
+        /* grid-template-columns: 4fr 1fr; */
+		grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+        gap: var(--gap-lg);
+    }
+}
+
+.quote-section {
+    background-color: var(--bg-muted);
+    border-block: 1px solid var(--border-color);
+}
+
+.quote-grid {
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.quote-grid blockquote {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   5. Универсальные сетки карточек (.cards-grid)
+   ========================================================================== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap-md);
+}
+
+@media (min-width: 640px) {
+	.cards-grid--2,
+    .cards-grid--3,
+    .cards-grid--4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 992px) {
+
+	.cards-grid--2 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+    .cards-grid--3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .cards-grid--4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background-color: var(--bg-main);
+}
+
+/* ==========================================================================
+   6. Сетка подвала (.footer-grid)
+   ========================================================================== */
+.site-footer {
+    border-top: 1px solid var(--border-color);
+    padding-block: 24px;
+    background-color: var(--bg-muted);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap-sm);
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+	body {
+		font-size: 18px;
+	}
+
+	.text-xl {
+		font-size: 2.3em;
+	}
+
+    .footer-grid {
+        grid-template-columns: 1fr auto;
+        text-align: left;
+    }
+}
