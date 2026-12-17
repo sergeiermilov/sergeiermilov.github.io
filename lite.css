@@ -69,6 +69,42 @@ blockquote {
     text-align: center;
 }
 
+.quote-block {
+  margin: 24px 0; /* Внешние отступы сверху и снизу */
+  padding: 16px 24px;  
+  background-color: #f8fafc; /* Легкий фон для выделения */
+  border-radius: 0 8px 8px 0; /* Скругление только правых углов */
+}
+
+.quote-block blockquote {
+  margin: 0; /* Убираем стандартные отступы браузера */
+  font-size: 1.5em;
+  line-height: 1.6;
+  color: #1e293b;
+  font-style: italic;
+}
+
+.quote-block blockquote p {
+  margin: 0 0 12px 0;
+}
+
+.quote-block blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.quote-block figcaption {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.quote-block cite {
+  font-style: normal; /* Убираем лишний курсив у тега cite */
+  font-weight: 400;
+}
+
+
 .text-center {
     text-align: center;
 }
